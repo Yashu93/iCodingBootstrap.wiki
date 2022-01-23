@@ -9,4 +9,7 @@ After that, I made a simple basic calculator(without any UI), and guess what if 
 After this day, studied computer as much as I can, and here's a simple result that i made a website in just 1 week of work in the age of 12 only. Ahh!! Age doesn't matter for success.
 I also created a game in 1.5 week, using Unity... you can check that out, in the game development blog of website.
 
+Now, **HOW I CREATED THIS WEBSITE?** I thought that to create a webpage for my journey or some blogs(or like, education related stuffs), and honestly at that time, I didn't knew how am i going to host this website.. 
+And then, i searched many ways to host a source code file of a webpage on internet for **FREE**!! ahh yeah, this was a little stupidity. And yup I found this, **GITHUB**!! and hosted my source code file here..!!
+
 And That's it for this Page... Work harder!!
