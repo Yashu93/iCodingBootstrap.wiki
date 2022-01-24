@@ -1,5 +1,4 @@
 Welcome to the iCodingBootstrap wiki!
-iCodingBootstrap is the first step ahead to the coding development of YASH RAJ!
 This was created by YASH RAJ in the month of August 2021.
 
 This is my story, YASH RAJ
